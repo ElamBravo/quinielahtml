@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiniela</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    
+    /* Imagen superior */
+    .imagen-superior {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .imagen-superior img {
+      width: 5vw; /* mitad de pantalla */
+      height: auto;
+      border: 2px solid #ccc;
+    }
+
+    /* Tabla */
+    .tabla-container {
+      transform: scale(0.4); /* escala visual más pequeña */
+      transform-origin: top center;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: auto;
+    }
+    th, td {
+      padding: 6px;
+      text-align: center;
+    }
+
+    /* Encabezado principal */
+    th.principal {
+      background-color: #f10509;
+      font-weight: bold;
+      border: 2px solid #000;
+      letter-spacing: 3.9em;
+    }
+
+    /* Celda de partido enmarcada */
+    td.partido-nombre {
+      background-color: #e0e0e0;
+      font-weight: bold;
+      text-align: left;
+      border: 2px solid #000;
+    }
+
+    /* Celdas de pronóstico */
+    td.bloque {
+      border: 2px solid red;
+      background-color: #fff5f5;
+      width: 40px;
+      font-weight: bold;
+       }
+
+    /* Bordes gruesos entre bloques */
+    .group-start {
+      border-left: 5px solid red !important;
+    }
+    .group-end {
+      border-right: 5px solid red !important;
+    }
+
+    /* Línea horizontal gruesa cada 4 partidos */
+    tr.partido:nth-child(4n+1) {
+      border-top: 5px solid red;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Imagen superior -->
+  <div class="La Quiniela">
+    <img src="https://tse2.mm.bing.net/th/id/582/200/300" alt="Imagen de referencia">
+    <img src="https://th.bing.com/th/id/582/200/300" alt="Imagen de referencia">
+</div>
+
+  <!-- Tabla de pronósticos -->
+  <div class="tabla-container">
+    <table>
+      <thead>
+        <tr>
+          <th>PARTIDO</th>
+          <th colspan="24" class="principal">PRONOSTICOS</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Partido 1 -->
+        <tr class="partido">
+          <td class="partido-nombre">GETAFE - VALLADOLID</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+
+        <!-- Partido 2 -->
+        <tr class="partido">
+          <td class="partido-nombre">SEVILLA - MÁLAGA</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+
+        <!-- Partido 3 -->
+        <tr class="partido">
+          <td class="partido-nombre">BARCELONA - ALMERÍA</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+
+        <!-- Partido 4 -->
+        <tr class="partido">
+          <td class="partido-nombre">R.MADRID-ATHLETIC CLUB</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+        <!-- Partido 5 -->
+        <tr class="partido">
+          <td class="partido-nombre">VILLAREAL-AT.MADRID</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+        <!-- Partido 6 -->
+        <tr class="partido">
+           <td class="partido-nombre">MALLORCA-ESPAÑOL</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+        <!-- Partido 7 -->
+        <tr class="partido">
+           <td class="partido-nombre">OSASUNA-BETIS</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+        <!-- Partido 8 -->
+        <tr class="partido">
+           <td class="partido-nombre">DEPORTIVO-SPORTING</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+        <!-- Partido 9 -->
+        <tr class="partido">
+           <td class="partido-nombre">NUMANCIA-RACING</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+         <!-- Partido 10 -->
+        <tr class="partido">
+           <td class="partido-nombre">ZARAGOZA-XEREZ</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+        <!-- Partido 11 -->
+        <tr class="partido">
+           <td class="partido-nombre">R.SOCIEDAD-CASTELLÓN</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+        <!-- Partido 12 -->
+        <tr class="partido">
+           <td class="partido-nombre">CÓRDOBA-TENERIFE</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+        <!-- Partido 13 -->
+        <tr class="partido">
+           <td class="partido-nombre">ALBECETE-CELTA</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+        <!-- Partido 14 -->
+        <tr class="partido">
+           <td class="partido-nombre">ELCHE-ALICANTE</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+          <td class="bloque group-start">1</td><td class="bloque">X</td><td class="bloque group-end">2</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>
+
